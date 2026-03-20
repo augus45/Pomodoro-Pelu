@@ -1,0 +1,13 @@
+# Python 
+__pycache__/ 
+*.pyc 
+# Credenciales y datos personales 
+.env 
+spotify_token.cache 
+pomodoro_config.json 
+pomodoro_deluxe.json 
+pomodoro_moderno.json 
+# Build 
+build/ 
+dist/ 
+*.spec 
